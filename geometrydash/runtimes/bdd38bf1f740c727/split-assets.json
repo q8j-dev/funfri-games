@@ -6,87 +6,87 @@
     "type": "application/wasm",
     "parts": [
       {
-        "url": "gd.wasm.part1",
+        "url": "gd.wasm.part1.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part2",
+        "url": "gd.wasm.part2.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part3",
+        "url": "gd.wasm.part3.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part4",
+        "url": "gd.wasm.part4.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part5",
+        "url": "gd.wasm.part5.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part6",
+        "url": "gd.wasm.part6.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part7",
+        "url": "gd.wasm.part7.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part8",
+        "url": "gd.wasm.part8.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part9",
+        "url": "gd.wasm.part9.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part10",
+        "url": "gd.wasm.part10.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part11",
+        "url": "gd.wasm.part11.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part12",
+        "url": "gd.wasm.part12.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part13",
+        "url": "gd.wasm.part13.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part14",
+        "url": "gd.wasm.part14.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part15",
+        "url": "gd.wasm.part15.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part16",
+        "url": "gd.wasm.part16.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part17",
+        "url": "gd.wasm.part17.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part18",
+        "url": "gd.wasm.part18.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part19",
+        "url": "gd.wasm.part19.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part20",
+        "url": "gd.wasm.part20.gz",
         "bytes": 20866662
       },
       {
-        "url": "gd.wasm.part21",
+        "url": "gd.wasm.part21.gz",
         "bytes": 1752980
       }
     ]
@@ -98,23 +98,23 @@
     "type": "application/octet-stream",
     "parts": [
       {
-        "url": "image.bin.part1",
+        "url": "image.bin.part1.gz",
         "bytes": 20866662
       },
       {
-        "url": "image.bin.part2",
+        "url": "image.bin.part2.gz",
         "bytes": 20866662
       },
       {
-        "url": "image.bin.part3",
+        "url": "image.bin.part3.gz",
         "bytes": 20866662
       },
       {
-        "url": "image.bin.part4",
+        "url": "image.bin.part4.gz",
         "bytes": 20866662
       },
       {
-        "url": "image.bin.part5",
+        "url": "image.bin.part5.gz",
         "bytes": 7759464
       }
     ]
